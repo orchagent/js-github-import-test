@@ -1,0 +1,7 @@
+{
+  "name": "js-github-import-test",
+  "version": "v1",
+  "type": "tool",
+  "description": "Test JS agent imported via GitHub App",
+  "required_secrets": []
+}
